@@ -1,0 +1,47 @@
+
+.textboxes{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  gap: 1rem;
+  min-height: 80dvh;
+}
+
+h2{
+  padding: 0;
+}
+
+
+#tools{
+  display: flex;
+  justify-content: end;
+  padding: 0.5rem 0;
+  gap: 1rem;
+}
+
+#textInput{
+  min-width: 40vw;
+  padding:0.5rem 1rem;
+}
+#textInput>textarea{
+  background-color: #483d8b;  
+  width: 100%;
+  min-height: 80%;
+}
+
+#textOutput{
+  min-width: 40vw;
+  padding:0.5rem 1rem;
+}
+#textOutput >:last-child{
+  border: 1px solid gray;
+  background-color:darkslategray;
+  min-height: 80%;
+}
+
+@media (max-width: 768px) {
+  .textboxes {
+    grid-template-columns: 1fr;
+  }
+
+}
